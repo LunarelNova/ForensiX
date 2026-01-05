@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Binaries & test artifacts
+*.bin
+*_copy
+badbin
+
+# OS junk
+.DS_Store
